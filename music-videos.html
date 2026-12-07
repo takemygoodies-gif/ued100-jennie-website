@@ -1,0 +1,49 @@
+<!-- Vishnan Stanley, Student ID: A00193769 -->
+<!doctype html> <!-- using HTML 5 -->
+<html lang="en"> <!-- language is english -->
+  <head> <!-- information for the browser, title and stylesheet -->
+    <meta charset="UTF-8" /> <!-- character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- makes the page scalable on different devices -->
+    <meta name="description" content="Official JENNIE music videos." /> <!-- description of the page -->
+    <title>Music Videos — JENNIE</title> <!-- page title -->
+    <link rel="icon" href="favicon.ico" sizes="any" /> <!-- icon shown in the browser tab -->
+    <link rel="stylesheet" href="style.css" /> <!-- link to the site's stylesheet -->
+  </head> <!-- end of head section -->
+  <body class="videos-page"> <!-- start of the music videos page -->
+    <header class="site-header"> <!-- header containing the logo and navigation -->
+      <a href="index.html#home" class="wordmark">JENNIE</a> <!-- returns to the home page -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button> <!-- opens and closes the menu on small screens -->
+      <nav id="main-navigation" aria-label="Main navigation"> <!-- navigation menu -->
+        <a href="index.html#about">About</a> <!-- opens the About section on the home page -->
+        <a href="https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M" target="_blank" rel="noreferrer">Music</a> <!-- opens Jennie's Spotify page in a new tab -->
+        <a href="music-videos.html" aria-current="page">Music videos</a> <!-- identifies this as the current page -->
+        <a href="https://www.ticketmaster.com/" target="_blank" rel="noreferrer">Shows</a> <!-- opens Ticketmaster in a new tab -->
+        <a href="https://shop.jenn.ie/" target="_blank" rel="noreferrer">Shop</a> <!-- opens Jennie's shop in a new tab -->
+        <a href="index.html#contact">Contact</a> <!-- opens the contact section on the home page -->
+      </nav> <!-- end of navigation menu -->
+    </header> <!-- end of header section -->
+    <main id="main-content"> <!-- main content of the page -->
+      <section class="videos-intro" aria-labelledby="videos-title"> <!-- introduces the video gallery -->
+        <p class="eyebrow">Official videos</p> <!-- small section label -->
+        <h1 id="videos-title">MUSIC<br />VIDEOS</h1> <!-- page heading -->
+        <p>Choose a video to open the player. Press play to watch, then select “Close player” or press Escape to return to the videos.</p> <!-- instructions for using and closing the player -->
+      </section> <!-- end of introduction -->
+      <section class="video-gallery" aria-label="Official JENNIE music videos"> <!-- grid of video thumbnails; each button stores the video ID and title for JavaScript -->
+        <button class="video-card" type="button" data-video-id="bB3-CUMERIU" data-title="Mantra" aria-label="Play Mantra official video"><img src="https://i.ytimg.com/vi/bB3-CUMERIU/hqdefault.jpg" alt="JENNIE Mantra official video thumbnail" /><span><small>Play official video</small>Mantra</span></button> <!-- Mantra video thumbnail and player details -->
+        <button class="video-card" type="button" data-video-id="cXmYNmQ4BuM" data-title="ZEN" aria-label="Play ZEN official video"><img src="https://i.ytimg.com/vi/cXmYNmQ4BuM/hqdefault.jpg" alt="JENNIE ZEN official video thumbnail" /><span><small>Play official video</small>ZEN</span></button> <!-- ZEN video thumbnail and player details -->
+        <button class="video-card" type="button" data-video-id="23urWKmHS6o" data-title="Love Hangover" aria-label="Play Love Hangover official video"><img src="https://i.ytimg.com/vi/23urWKmHS6o/hqdefault.jpg" alt="JENNIE and Dominic Fike Love Hangover official video thumbnail" /><span><small>Play official video</small>Love Hangover</span></button> <!-- Love Hangover video thumbnail and player details -->
+        <button class="video-card" type="button" data-video-id="eWAdpUyzCkI" data-title="ExtraL" aria-label="Play ExtraL official video"><img src="https://i.ytimg.com/vi/eWAdpUyzCkI/hqdefault.jpg" alt="JENNIE and Doechii ExtraL official video thumbnail" /><span><small>Play official video</small>ExtraL</span></button> <!-- ExtraL video thumbnail and player details -->
+        <button class="video-card" type="button" data-video-id="Ao2GsXHMD_4" data-title="Seoul City" aria-label="Play Seoul City official video"><img src="https://i.ytimg.com/vi/Ao2GsXHMD_4/hqdefault.jpg" alt="JENNIE Seoul City official video thumbnail" /><span><small>Play official video</small>Seoul City</span></button> <!-- Seoul City video thumbnail and player details -->
+      </section> <!-- end of video gallery -->
+      <section id="video-player" class="video-player" aria-labelledby="player-title" hidden> <!-- player stays hidden until a video is selected -->
+        <div class="player-bar"> <!-- player heading and close control -->
+          <h2 id="player-title">Now playing</h2> <!-- JavaScript updates this with the selected video title -->
+          <button id="close-player" class="close-player" type="button">Close player <span aria-hidden="true">×</span></button> <!-- closes the video player -->
+        </div> <!-- end of player bar -->
+        <div class="player-wrap"><iframe id="video-frame" title="JENNIE official music video player" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe></div> <!-- embeds the selected YouTube video -->
+      </section> <!-- end of player section -->
+    </main> <!-- end of main content -->
+    <footer><a href="index.html#home" class="footer-wordmark">JENNIE</a><div class="social-links" aria-label="Social media"><a href="https://www.instagram.com/jennierubyjane/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@jennierubyjane" target="_blank" rel="noreferrer">YouTube</a><a href="https://www.tiktok.com/@jennierubyjane" target="_blank" rel="noreferrer">TikTok</a></div><p>© <span id="year"></span> JENNIE. Prototype for educational use.</p></footer> <!-- footer includes the home link, social media links and copyright information -->
+    <script src="script.js"></script> <!-- connects the JavaScript for the menu, player and copyright year -->
+  </body> <!-- end of body section -->
+</html> <!-- end of HTML document -->
