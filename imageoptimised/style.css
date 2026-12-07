@@ -1,0 +1,526 @@
+/* Vishnan Stanley, Student ID: A00193769 */
+* { /*selects everything on the page */
+  box-sizing: border-box; /*keeps padding inside the size of items */
+} /*ends this rule set */
+
+html { /*styles the whole page */
+  scroll-behavior: smooth; /*makes scrolling between sections smooth */
+} /*ends this rule set */
+
+body { /*main page styles */
+  margin: 0; /*removes the default space around the page */
+  font-family: Arial, sans-serif; /*sets the main font */
+  background: #f4f0e9; /*sets the page background colour */
+  color: #0b0b0b; /*sets the main text colour */
+} /*ends this rule set */
+
+a { /*styles all links */
+  color: inherit; /*makes links use the same colour as the text */
+  text-decoration: none; /*removes the underline from links */
+} /*ends this rule set */
+
+button, /*selects buttons */
+input, /*selects text boxes */
+select, /*selects dropdown boxes */
+textarea { /*selects message boxes */
+  font: inherit; /*makes them use the main font */
+} /*ends this rule set */
+
+button { /*styles all buttons */
+  border: none; /*removes the button border */
+  cursor: pointer; /*shows a hand cursor when hovering */
+} /*ends this rule set */
+
+
+.site-header { /*styles the header section */
+  position: absolute; /*keeps the header at the top of the page */
+  z-index: 2; /*keeps the header in front of the image */
+  display: flex; /*places header items in a row */
+  justify-content: space-between; /*puts space between header items */
+  align-items: center; /*lines up header items in the middle */
+  width: 100%; /*makes the header full width */
+  height: 84px; /*sets the header height */
+  padding: 0 5%;  /*adds space on the left and right */
+  color: white; /*sets the header text colour to white */
+  border-bottom: 1px solid #ffffff80; /*adds a light line under the header */
+} /*ends this rule set */
+
+.wordmark, /*selects the name in the header */
+.footer-wordmark { /*selects the name in the footer */
+  font-family: Georgia, serif; /*sets the font for the name */
+  font-size: 27px; /*sets the size of the name */
+  letter-spacing: 3px; /*adds space between letters */
+} /*ends this rule set */
+
+.site-header nav { /*styles the navigation menu */
+  display: flex; /*places menu links in a row */
+  gap: 25px; /*adds space between menu links */
+  font-size: 11px; /*sets the menu link size */
+  font-weight: bold; /*makes menu links bold */
+  text-transform: uppercase; /*makes menu links capital letters */
+} /*ends this rule set */
+
+.header-listen { /*styles the listen link */
+  font-size: 11px; /*sets the link size */
+  font-weight: bold; /*makes the link bold */
+  text-transform: uppercase; /*makes the link capital letters */
+} /*ends this rule set */
+
+.menu-button { /*styles the menu button */
+  display: none; /*hides the menu button on larger screens */
+  color: white; /*sets the button text to white */
+  background: transparent; /*removes the button background */
+} /*ends this rule set */
+
+.menu-lines i { /*styles the lines in the menu icon */
+  display: block; /*makes each line show */
+  width: 24px; /*sets the line width */
+  height: 1px; /*sets the line height */
+  margin: 5px; /*adds space between lines */
+  background: white; /*sets the lines to white */
+} /*ends this rule set */
+
+/*hero section */
+.hero { /*styles the main image section */
+  position: relative; /*lets items be placed over the image */
+  min-height: 100vh; /*makes the section fill the screen height */
+  color: white; /*sets the text colour to white */
+  background-image: linear-gradient(90deg, #000000b3, transparent), url("assets/jennie-hero.jpeg"); /*adds the image and dark overlay */
+  background-position: center; /*centres the image */
+  background-size: cover; /*makes the image fill the section */
+} /*ends this rule set */
+
+.hero-copy { /*styles the hero text */
+  position: absolute; /*places the text over the image */
+  bottom: 8%; /*adds space below the text */
+  left: 8%; /*adds space to the left of the text */
+} /*ends this rule set */
+
+.eyebrow, /*selects the small heading text */
+.section-number { /*selects the section number */
+  font-size: 11px; /*sets the text size */
+  font-weight: bold; /*makes the text bold */
+  letter-spacing: 2px; /*adds space between letters */
+  text-transform: uppercase; /*makes the text capital letters */
+} /*ends this rule set */
+
+.hero h1 { /*styles the main hero heading */
+  margin: 0; /*removes space around the heading */
+  font-family: Impact, sans-serif; /*sets the heading font */
+  font-size: clamp(100px, 17vw, 270px); /*changes the size for different screens */
+  font-weight: normal; /*sets the text thickness */
+  line-height: 0.9; /*sets the space between lines */
+} /*ends this rule set */
+
+.hero-bottom p { /*styles the hero quote */
+  margin: 20px 0 0; /*adds space above the quote */
+  font-family: Georgia, serif; /*sets the quote font */
+  font-size: 30px; /*sets the quote size */
+  font-style: italic; /*makes the quote italic */
+} /*ends this rule set */
+
+.hero-side-note {  /*styles the text on the side of the hero section */
+  position: absolute; /*places the text over the image */
+  top: 50%; /*moves the text halfway down */
+  right: 20px; /*adds space on the right side */
+  font-size: 10px; /*sets the text size */
+  letter-spacing: 2px; /*adds space between letters */
+  text-transform: uppercase; /*makes the text capital letters */
+  transform: rotate(90deg); /*turns the text sideways */
+} /*ends this rule set */
+
+
+.section-pad {  /*adds space inside sections */
+  padding: 110px 8%; /*adds space around section content */
+} /*ends this rule set */
+
+.about { /*styles the about section */
+  color: white; /*sets the text colour to white */
+  background: black; /*sets the background colour to black */
+} /*ends this rule set */
+
+.about-heading { /*styles the about heading */
+  margin: 70px auto; /*adds space above and below the heading */
+  text-align: center; /*centres the heading text */
+} /*ends this rule set */
+
+.about-heading h2, /*selects the about heading */
+.contact h2 { /*selects the contact heading */
+  margin: 15px 0; /*adds space above and below the heading */
+  font-family: Georgia, serif; /*sets the heading font */
+  font-size: clamp(52px, 7vw, 110px); /*changes the size for different screens */
+  font-weight: normal; /*sets the text thickness */
+  line-height: 1; /*sets the space between lines */
+} /*ends this rule set */
+
+.about-title-accent, /*selects the coloured about text */
+.contact em { /*selects the coloured contact text */
+  color: #a175a3; /*sets the text colour to purple */
+} /*ends this rule set */
+
+.about-grid { /*styles the about section layout */
+  display: grid; /*uses a grid layout */
+  grid-template-columns: 1fr 1fr; /*creates two columns */
+  gap: 10%; /*adds space between columns */
+  align-items: center; /*lines up items in the middle */
+} /*ends this rule set */
+
+.about-photo { /*styles the about section photo */
+  min-height: 650px; /*sets the smallest height of the photo */
+  background: url("assets/jennie-about.jpg") center / cover; /*makes the photo fill the area */
+} /*ends this rule set */
+
+.about-copy p { /*styles the about section text */
+  color: #b0aca8; /*sets the text colour to grey */
+  line-height: 1.7; /*adds space between lines */
+} /*ends this rule set */
+
+.about-copy .intro { /*styles the intro text */
+  color: #a175a3; /*sets the text colour to purple */
+  font-family: Georgia, serif; /*sets the intro font */
+  font-size: 27px; /*sets the intro text size */
+  line-height: 1.3; /*adds space between lines */
+} /*ends this rule set */
+
+.artist-facts { /*styles the artist facts section */
+  margin-top: 45px; /*adds space above the facts */
+  border-top: 1px solid #555; /*adds a line above the facts */
+} /*ends this rule set */
+
+.artist-facts div { /*styles each artist fact row */
+  display: grid; /*uses a grid layout */
+  grid-template-columns: 1fr 1fr; /*creates two columns */
+  padding: 15px 0; /*adds space inside each row */
+  border-bottom: 1px solid #555; /*adds a line under each row */
+} /*ends this rule set */
+
+.artist-facts dt { /*styles the fact labels */
+  color: #aaa; /*sets the text colour to grey */
+  font-size: 11px; /*sets the text size */
+  text-transform: uppercase; /*makes the text capital letters */
+} /*ends this rule set */
+
+.contact { /*styles the contact section */
+  display: grid; /*uses a grid layout */
+  grid-template-columns: 1fr 1fr; /*creates two columns */
+  gap: 10%; /*adds space between columns */
+  color: white; /*sets the text colour to white */
+  background: #0b0b0b; /*sets the background colour to dark */
+} /*ends this rule set */
+
+.contact-intro .section-number { /*styles the contact section number */
+  margin-bottom: 80px; /*adds space below the number */
+} /*ends this rule set */
+
+.contact-intro p { /*styles the contact text */
+  color: #aaa; /*sets the text colour to grey */
+} /*ends this rule set */
+
+.required-note { /*styles the required fields note */
+  margin-top: 40px; /*adds space above the note */
+  font-size: 12px; /*sets the note text size */
+} /*ends this rule set */
+
+.contact-form { /*styles the contact form */
+  display: flex; /*uses a flex layout */
+  flex-direction: column; /*places form items in one column */
+  gap: 25px; /*adds space between form fields */
+} /*ends this rule set */
+
+.form-row { /*styles the first form row */
+  display: grid; /*uses a grid layout */
+  grid-template-columns: 1fr 1fr; /*creates two columns */
+  gap: 25px; /*adds space between form fields */
+} /*ends this rule set */
+
+.contact-form label { /*styles the form labels */
+  display: flex; /*uses a flex layout */
+  flex-direction: column; /*places label items in one column */
+  color: #bbb; /*sets the text colour to grey */
+  font-size: 11px; /*sets the text size */
+  font-weight: bold; /*makes the text bold */
+  text-transform: uppercase; /*makes the text capital letters */
+} /*ends this rule set */
+
+.contact-form input, /*selects text boxes */
+.contact-form select, /*selects dropdown boxes */
+.contact-form textarea { /*selects the message box */
+  padding: 10px 0; /*adds space inside the fields */
+  color: white; /*sets the text colour to white */
+  background: transparent; /*removes the background colour */
+  border: none; /*removes the border */
+  border-bottom: 1px solid #555; /*adds a line under each field */
+} /*ends this rule set */
+
+.submit-button { /*styles the send button */
+  display: flex; /*places button items in a row */
+  justify-content: space-between; /*puts space between button items */
+  padding: 18px 0; /*adds space inside the button */
+  color: white; /*sets the text colour to white */
+  background: transparent; /*removes the button background */
+  border-top: 1px solid white; /*adds a line above the button */
+  border-bottom: 1px solid white; /*adds a line below the button */
+  font-size: 12px; /*sets the text size */
+  font-weight: bold; /*makes the text bold */
+  text-transform: uppercase; /*makes the text capital letters */
+} /*ends this rule set */
+
+.form-status { /*styles the form message */
+  min-height: 20px; /*keeps space for the message */
+  color: #d7aaa9; /*sets the message colour */
+} /*ends this rule set */
+
+
+footer { /*styles the footer section */
+  display: flex; /*places footer items in a row */
+  justify-content: space-between; /*puts space between footer items */
+  align-items: center; /*lines up footer items in the middle */
+  padding: 45px 8%; /*adds space inside the footer */
+  color: white; /*sets the text colour to white */
+  background: #0b0b0b; /*sets the background colour to dark */
+  border-top: 1px solid #333; /*adds a line above the footer */
+} /*ends this rule set */
+
+.social-links { /*styles the social media links */
+  display: flex; /*places social media links in a row */
+  gap: 20px; /*adds space between social media links */
+  font-size: 11px; /*sets the text size */
+  text-transform: uppercase; /*makes the text capital letters */
+} /*ends this rule set */
+
+footer p { /*styles the footer text */
+  color: #888; /*sets the text colour to grey */
+  font-size: 10px; /*sets the text size */
+} /*ends this rule set */
+
+@media (max-width: 800px) { /*styles for smaller screens */
+  .site-header { /*styles the header on smaller screens */
+    height: 72px; /*sets the header height */
+    padding: 0 20px; /*adds space on the left and right */
+  } /*ends this rule set */
+
+  .site-header nav { /*styles the navigation menu on smaller screens */
+    position: absolute; /*positions the menu */
+    top: 72px; /*moves the menu below the header */
+    left: 0; /*starts the menu at the left side */
+    display: none; /*hides the menu at first */
+    flex-direction: column; /*places menu links in one column */
+    width: 100%; /*makes the menu full width */
+    gap: 0; /*removes space between menu links */
+    padding: 20px; /*adds space inside the menu */
+    color: #0b0b0b; /*changes the menu text colour to black */
+    background: #f4f0e9; /*background colour of navigation menu*/
+  } /*ends this rule set */
+
+  .site-header nav.is-open { /*shows navigation menu when button is clicked */
+    display: flex;  /*makes open menu visible*/
+  } /* ends this rule set */
+
+  .site-header nav a { /*styles each link in the mobile nav menu */
+    padding: 15px 0; /* adds space above and below each menu link*/
+    border-bottom: 1px solid #ccc; /*adds a light line under each menu link */
+  } /* ends this rule set */
+
+  .menu-button { /* shows the menu button on smaller screens */
+    display: flex; /*makes the menu button appear */
+    align-items: center; /*lines up the text and menu icon in the middle */
+  } /*Ends this rule set */
+
+  .header-listen, /*hides the listen link on smaller screens */
+  .hero-side-note { /* text going horizontally down right of page */
+    display: none; /*hides these items */
+  } /*ends this rule set */
+
+  .hero-copy { /*hero text position for smaller screens */
+    right: 20px; /*adds space between hero text and right hand side of screen */
+    bottom: 60px; /* adds space between hero text and bottom of screen */
+    left: 20px; /*adds space between hero text and left side of the screen */
+  } /*ends this rule set*/
+
+  .section-pad { /*space around sections on smaller screens */
+    padding: 80px 20px;  /*adds space inside each section on smaller screens */
+  } /*ends this rule set */
+  .about-grid, /*about section grid */
+  .contact, /*contact section */
+  .form-row { 
+    grid-template-columns: 1fr; /*changes the form fields into one column on smaller screens */
+  } /*ends this rule set */
+
+  .about-photo { /*about section photo */
+    min-height: 500px; /*smallest height of about photo on smaller screens */
+  } /*ends this rule set*/
+
+  footer { /*footer section */
+    display: block; /*places footer items underneath each other on smaller screens */
+  } /*ends this rule set */
+
+  .social-links { /*styles the social media links on smaller screens */
+    margin: 25px 0; /*adds space below and above social media links */
+    flex-wrap: wrap; /*links move to new line if there is not enough space */
+  } /*ends this rule set */
+} /*ends mobile screen section */
+
+/* music videos page */
+.videos-page { /* styles the music videos page */
+  background: #0b0b0b; /* keeps the page consistent with the dark site sections */
+  color: white; /* sets the main text colour */
+} /* ends this rule set */
+
+.videos-page .site-header { /* keeps the page header visible on the dark background */
+  position: relative; /* places the header above the page content */
+  background: #0b0b0b; /* gives the header a dark background */
+} /* ends this rule set */
+
+.videos-intro { /* styles the music videos introduction */
+  padding: 100px 8% 65px; /* adds space around the introduction */
+  border-bottom: 1px solid #333; /* adds a subtle dividing line */
+} /* ends this rule set */
+
+.videos-intro h1 { /* styles the page title */
+  margin: 15px 0 0; /* adds space above the title */
+  font-family: Impact, sans-serif; /* matches the large site heading style */
+  font-size: clamp(64px, 12vw, 180px); /* makes the title responsive */
+  font-weight: normal; /* keeps the Impact type style */
+  line-height: .85; /* keeps the title compact */
+} /* ends this rule set */
+
+.videos-intro p:last-child { /* styles the introduction text */
+  max-width: 460px; /* keeps the paragraph easy to read */
+  margin: 35px 0 0 auto; /* places the paragraph toward the right */
+  color: #b0aca8; /* uses the site's soft grey text colour */
+  line-height: 1.7; /* adds comfortable line spacing */
+} /* ends this rule set */
+
+.video-gallery { /* styles the responsive video thumbnail grid */
+  display: grid; /* uses a grid for the video cards */
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* creates three flexible columns */
+  gap: 2px; /* creates fine lines between cards */
+  padding: 2px; /* continues the fine card border around the grid */
+  background: #333; /* provides the grid line colour */
+} /* ends this rule set */
+
+.video-card { /* styles each clickable video thumbnail */
+  position: relative; /* allows text to sit over the thumbnail */
+  display: block; /* makes the button fill its grid space */
+  min-height: 260px; /* gives each card a strong editorial shape */
+  padding: 0; /* removes default button spacing */
+  overflow: hidden; /* keeps the image inside the card */
+  color: white; /* makes card text white */
+  text-align: left; /* aligns card text to the left */
+  background: #151515; /* supplies a dark fallback while the thumbnail loads */
+} /* ends this rule set */
+
+.video-card img { /* styles YouTube's official thumbnail */
+  width: 100%; /* makes the thumbnail fill the card */
+  height: 100%; /* makes the thumbnail fill the card */
+  object-fit: cover; /* crops the image without stretching it */
+  transition: transform .35s ease, opacity .35s ease; /* softly animates hover feedback */
+} /* ends this rule set */
+
+.video-card::after { /* adds a readable dark overlay over each thumbnail */
+  position: absolute; /* places the overlay over the image */
+  inset: 0; /* covers the whole card */
+  content: ''; /* creates the overlay */
+  background: linear-gradient(0deg, #000000d9, transparent 65%); /* darkens the bottom of the thumbnail */
+} /* ends this rule set */
+
+.video-card span { /* styles the video title and play label */
+  position: absolute; /* places the text over the thumbnail */
+  z-index: 1; /* keeps the text in front of the overlay */
+  right: 22px; /* adds space at the right */
+  bottom: 20px; /* adds space below the text */
+  left: 22px; /* adds space at the left */
+  font-family: Georgia, serif; /* matches the site's editorial type */
+  font-size: clamp(22px, 3vw, 36px); /* makes the title responsive */
+} /* ends this rule set */
+
+.video-card small { /* styles the play label */
+  display: block; /* puts the label on a new line */
+  margin-bottom: 8px; /* adds space under the label */
+  font-family: Arial, sans-serif; /* uses the site body type */
+  font-size: 10px; /* keeps the label understated */
+  font-weight: bold; /* makes the label clear */
+  letter-spacing: 2px; /* matches the site's small label style */
+  text-transform: uppercase; /* makes the label capital letters */
+} /* ends this rule set */
+
+.video-card:hover img, .video-card:focus-visible img { /* gives pointer and keyboard users the same feedback */
+  opacity: .72; /* subtly darkens the thumbnail */
+  transform: scale(1.04); /* gently enlarges the thumbnail */
+} /* ends this rule set */
+
+.video-card:focus-visible, .close-player:focus-visible { /* makes keyboard focus clear */
+  outline: 3px solid #a175a3; /* uses the site's purple accent colour */
+  outline-offset: -3px; /* keeps the outline inside the element */
+} /* ends this rule set */
+
+.video-player { /* styles the open video player area */
+  padding: 65px 8% 100px; /* adds space around the player */
+  background: #f4f0e9; /* uses the site's light background colour */
+  color: #0b0b0b; /* makes player text dark */
+} /* ends this rule set */
+
+.player-bar { /* styles the player heading and close control */
+  display: flex; /* places the heading and button in a row */
+  justify-content: space-between; /* places them at opposite edges */
+  align-items: center; /* lines them up vertically */
+  gap: 25px; /* adds space if the row wraps */
+  margin-bottom: 25px; /* adds space above the video */
+} /* ends this rule set */
+
+.player-bar h2 { /* styles the current video heading */
+  margin: 0; /* removes default heading space */
+  font-family: Georgia, serif; /* matches the site editorial type */
+  font-size: clamp(28px, 4vw, 52px); /* makes the heading responsive */
+  font-weight: normal; /* keeps the elegant heading style */
+} /* ends this rule set */
+
+.close-player { /* styles the close and return control */
+  padding: 12px 0; /* adds vertical click space */
+  color: #0b0b0b; /* sets dark text */
+  background: transparent; /* removes the default button background */
+  border-top: 1px solid #0b0b0b; /* adds a line above the button */
+  border-bottom: 1px solid #0b0b0b; /* adds a line below the button */
+  font-size: 11px; /* keeps the control consistent with nav text */
+  font-weight: bold; /* makes the control clear */
+  letter-spacing: 1px; /* adds the site's label spacing */
+  text-transform: uppercase; /* makes the control capital letters */
+} /* ends this rule set */
+
+.player-wrap { /* keeps the YouTube player in a video shape */
+  aspect-ratio: 16 / 9; /* maintains a standard video ratio */
+  background: #000; /* supplies a black player background */
+} /* ends this rule set */
+
+.player-wrap iframe { /* makes the embedded YouTube player fill its container */
+  width: 100%; /* fills the player width */
+  height: 100%; /* fills the player height */
+  border: 0; /* removes the iframe border */
+} /* ends this rule set */
+
+@media (max-width: 800px) { /* styles the music videos page on smaller screens */
+  .videos-intro { /* adjusts intro spacing for smaller screens */
+    padding: 70px 20px 50px; /* uses the site mobile side spacing */
+  } /* ends this rule set */
+
+  .videos-intro p:last-child { /* aligns the intro paragraph on smaller screens */
+    margin-left: 0; /* places it at the left edge */
+  } /* ends this rule set */
+
+  .video-gallery { /* changes the video grid for smaller screens */
+    grid-template-columns: 1fr; /* uses one easy-to-tap column */
+  } /* ends this rule set */
+
+  .video-card { /* adjusts the thumbnail height on smaller screens */
+    min-height: 230px; /* preserves a strong card size */
+  } /* ends this rule set */
+
+  .video-player { /* adjusts player spacing for smaller screens */
+    padding: 50px 20px 70px; /* uses the site mobile side spacing */
+  } /* ends this rule set */
+
+  .player-bar { /* stacks the player controls if needed */
+    align-items: flex-start; /* aligns controls to the left */
+    flex-direction: column; /* makes controls easier to use on small screens */
+  } /* ends this rule set */
+} /* ends the music videos mobile section */

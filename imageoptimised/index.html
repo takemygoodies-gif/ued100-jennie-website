@@ -1,0 +1,48 @@
+<!-- Vishnan Stanley, Student ID: A00193769-->
+<!doctype html> <!-- using HTML 5 -->
+<html lang="en"> <!-- language is english -->
+  <head> <!-- info for the browser, title, links to stylesheets and settings -->
+    <meta charset="UTF-8" /> <!-- character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- makes page scalable for different devices -->
+    <meta name="description" content="JENNIE — artist, performer and visionary." /> <!-- short descripton, useful for search engines -->
+    <title>JENNIE</title> <!-- page title -->
+    <!-- Uses the local stylesheet; no Google Fonts or other external font files are needed -->
+    <link rel="stylesheet" href="style.css" /> <!-- link to the stylesheet -->
+  </head> <!-- end of head section -->
+  <body> <!-- start of body section -->
+    <header class="site-header"> <!-- header section, contains website logo, navigation and "listen" link -->
+      <a href="#home" class="wordmark">JENNIE</a> <!-- click this and user goes back to the top of the page -->
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span>Menu</span><span class="menu-lines" aria-hidden="true"><i></i><i></i></span></button> <!-- open and close menu on small screens -->
+      <nav id="main-navigation" aria-label="Main navigation"> <!-- navigation menu -->
+        <a href="#about">About</a> <!-- scrolls down to the About section -->
+        <a href="https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M" target="_blank" rel="noreferrer">Music</a> <!-- opens Jennie's Spotify page in a new tab -->
+        <a href="music-videos.html">Music videos</a> <!-- opens the music videos page -->
+        <a href="https://www.ticketmaster.com/" target="_blank" rel="noreferrer">Shows</a> <!-- opens Ticketmaster in a new tab -->
+        <a href="https://shop.jenn.ie/" target="_blank" rel="noreferrer">Shop</a> <!-- opens Jennie's shop in a new tab -->
+        <a href="#contact">Contact</a> <!-- scroll down to contact section -->
+      </nav> <!-- end of navigation menu -->
+      <a class="header-listen" href="https://open.spotify.com/artist/250b0Wlc5Vk0CoUsaCY84M" target="_blank" rel="noreferrer">Listen now <span aria-hidden="true">↗</span></a> <!-- open jennie's spotify page in new tab -->
+    </header> <!-- end of header section -->
+    <main id="main-content"> <!-- main content of the page -->
+      <section id="home" class="hero" aria-labelledby="hero-title"> <!-- hero section, main section users see when opening the page -->
+        <div class="hero-photo" role="img" aria-label="Jennie in an editorial portrait"></div> <!-- main photo of jennie, used as background  -->
+        <div class="hero-copy"><p class="eyebrow">Artist · Performer · Visionary</p><h1 id="hero-title">JENNIE</h1><div class="hero-bottom"><p>Heaven lost her.</p></div></div> <!-- text on top of photo-->
+        <p class="hero-side-note" aria-hidden="true" style="right: -75px;">Seoul · Paris · Los Angeles</p> <!-- text on side of page-->
+      </section> <!-- end of hero section -->
+      <section id="about" class="about section-pad" aria-labelledby="about-title"> <!-- about section -->
+        <div class="section-number">01 / About</div> <!-- section number -->
+        <div class="about-heading"><p class="eyebrow">Jennie Ruby Jane</p><h2 id="about-title"><span class="about-title-primary">A global icon,</span> <span class="about-title-accent"><em>on her own terms</em></span></h2></div> <!-- about heading -->
+        <div class="about-grid"> <!-- creates two columns for picture and text -->
+          <div class="about-photo" role="img" aria-label="Editorial portrait of Jennie, photographed by TV10, CC BY 3.0"></div> <!-- picture column -->
+          <div class="about-copy"><p class="intro">JENNIE is a South Korean artist, performer and creative force whose work moves effortlessly between music, fashion and culture.</p><p>Born in Seoul and raised between South Korea and New Zealand, she debuted as a member of BLACKPINK in 2016. Her distinctive voice, magnetic performance style and global perspective have made her one of her generation’s most influential artists.</p><p>In 2018, JENNIE became the first BLACKPINK member to release solo music with “SOLO.” Today, through her label ODDATELIER, she continues to define her own creative direction—culminating in her debut studio album, <em>Ruby</em>.</p><dl class="artist-facts"><div><dt>Based</dt><dd>Seoul, South Korea</dd></div><div><dt>Debut</dt><dd>2016 / BLACKPINK</dd></div><div><dt>Label</dt><dd>ODDATELIER</dd></div></dl></div> <!-- contains jennie's biography -->
+        </div> <!-- end of about grid -->
+      </section>  <!-- end of about section -->
+      <section id="contact" class="contact section-pad" aria-labelledby="contact-title"> <!-- contact section containing contact form -->
+        <div class="contact-intro"><div class="section-number">02 / Contact</div><p class="eyebrow">Get in touch</p><h2 id="contact-title">Let’s start a<br /><em>conversation.</em></h2><p>For general, press and partnership enquiries, send a message using the form.</p><p class="required-note">Fields marked <span aria-hidden="true">*</span> are required.</p></div> <!-- contains contact section heading, instructions and required field note -->
+        <form class="contact-form"><div class="form-row"><label>Name <span aria-hidden="true">*</span><input name="name" type="text" required autocomplete="name" /></label><label>Email address <span aria-hidden="true">*</span><input name="email" type="email" required autocomplete="email" /></label></div><label>Subject <span aria-hidden="true">*</span><select name="subject" required><option value="" selected disabled>Select an enquiry type</option><option>General enquiry</option><option>Press and media</option><option>Partnerships</option><option>Live booking</option></select></label><label>Message <span aria-hidden="true">*</span><textarea name="message" rows="5" required></textarea></label><button class="submit-button" type="submit">Send message <span aria-hidden="true">→</span></button><div class="form-status" role="status" aria-live="polite"></div></form> <!-- contains contact form where users enter info -->
+      </section> <!-- end of contact section -->
+    </main> <!-- end of main content -->
+    <footer><a href="#home" class="footer-wordmark">JENNIE</a><div class="social-links" aria-label="Social media"><a href="https://www.instagram.com/jennierubyjane/" target="_blank" rel="noreferrer">Instagram</a><a href="https://www.youtube.com/@jennierubyjane" target="_blank" rel="noreferrer">YouTube</a><a href="https://www.tiktok.com/@jennierubyjane" target="_blank" rel="noreferrer">TikTok</a></div><p>© <span id="year"></span> JENNIE. Prototype for educational use.</p></footer> <!-- footer includes a link to the top, social media links and copyright information -->
+    <script src="script.js"></script> <!-- conntects the javascript file that controls the menu, contact form message and copyright year -->
+  </body> <!-- end of body section -->
+</html> <!-- end of html document -->
